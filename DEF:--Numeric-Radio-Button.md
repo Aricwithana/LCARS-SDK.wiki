@@ -21,7 +21,7 @@ Default Args:
  altLabel		- String
  color			- String
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
- nbValue		- String/Int 
+ nbValue		- String 
  state			- String
  template		- Array, [{type:'button'}, {type:'bar'}]
  noTransition		- Boolean, true
