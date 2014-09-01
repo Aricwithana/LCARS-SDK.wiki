@@ -23,7 +23,6 @@ $(def).createObject({});
  hidden       - Boolean, true
  fade         - Boolean, true			
  class        - String
- flex         - String, 'h/v'
  flexC        - String, 'h/v'
  href         - String
  children     - Object, [{type:'button'}, {type:'bar'}]
