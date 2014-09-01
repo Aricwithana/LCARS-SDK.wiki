@@ -7,7 +7,7 @@
 </div>
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'numericRadioButton', label:'Shield Status', name:'sampleRadio', template:sdkTemplates.numericRadioButtons.typeA, nbValue:75, click:shieldStatus, tap:shieldStatus}
+var def = {type:'numericRadioButton', label:'Shield Status', name:'sampleRadio', template:sdkTemplates.numericRadioButtons.typeA, nbValue:75}
 
 //Create Object from Definition
 $(def).createObject({});
