@@ -8,7 +8,7 @@
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'numericBlock', label:'Shield Status', template:sdkTemplates.numericButtons.typeA, value:75, click:shieldStatus, tap:shieldStatus}
+var def = {type:'numericButton', label:'Shield Status', template:sdkTemplates.numericButtons.typeA, nbValue:'75', click:shieldStatus, tap:shieldStatus}
 
 //Create Object from Definition
 $(def).createObject({});
