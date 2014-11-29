@@ -38,3 +38,7 @@ All objects are put into the global array as a singleton definition. As an examp
 
 `//Retrieve full definition via $.fn`<br>
 `$(element).getDefinition(); => Get {} else false`<br>
+
+`//Retrieve direct chilren via $.fn`<br>
+`$(element).getChildren(); => Array - [{type:'button', label:'bleh'}, {type:'block', color:'red'}] - Returns children definitions `<br>
+`$(element).getChildren(true); => Array - ['block_13', 'btn_ClickMe'] - Returns children IDs `<br>
