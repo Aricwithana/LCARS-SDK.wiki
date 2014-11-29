@@ -1,7 +1,7 @@
 <div class="description">
 <p>A checkbox button is a specialized complex button.   Instead of the normal DIV/A tags, these checkboxs are made out of the LABEL tag.  Inside the first child must always be the input, which is fully hidden from view.  When using the create API, the input is automatically handled.</p>
 
-<p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'sdkTemplates.checkboxButtons.typeName'.</p>
+<p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'sdkTemplates.checkboxButtons.typeName/sdkTemplates.numericCheckboxButtons.typeName'.</p>
 
 <p>Since a checkbox button is a complex button, apply the same techniques.</p>
 
