@@ -25,13 +25,13 @@
 &lt;div class="button" data-type="button" data-label="text" data-color="burnt orange"&gt;&lt;/div&gt;
 
 //Set-Get-Clear
-$(element).objectColor() => Get
-$(element).objectColor('red'); => Set
+$(element).objecSettings('color') => Get
+$(element).objecSettings({color:'red'}); => Set
 
-$(element).objectColor(['red', 'burnt orange', 'blue']); => Set randomly selected color from array
+$(element).objecSettings({color:['red', 'burnt orange', 'blue']}); => Set randomly selected color from array
 
 var colorArray = ['red', 'burnt orange', 'blue'];
-$(element).objectColor(colorArray); => Set randomly selected color from array
+$(element).objecSettings({color:colorArray}); => Set randomly selected color from array
 
-$(element).objectColor('remove'); => Remove
+$(element).objecSettings({color:null}); => Remove
 </pre> 
