@@ -3,11 +3,11 @@
 
 <p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'sdkTemplates.checkboxButtons.typeName'.</p>
 
-<p>Included with the SDK is an additional child element .checkBlock which has a default CSS setting to change style when the checkbox button is checked vs unchecked.  This is not required to be used for any element or just a plain button can be styled to display selection.  This allows for all kinds of styles and visual changes for checkbox buttons.</p>
+<p>Since a checkbox button is a complex button, apply the same techniques.</p>
 
-<p>Radio buttons and checkbox buttons have the native change events prevented.  The function, preventLabelDoubleEvent, is automatically applied to bound events to radio/checkboxes and the checked/uncheck event is handled manually.  This is to prevent the double triggering of bound events.</p>
+<p>Included with the SDK is an additional child element .checkBlock which has a default CSS setting to change style when the checkbox button is checked vs unchecked.  This is not required to be used for any element or just a plain button can be styled to display selection.  This allows for all kinds of styles and visual changes for checkbox buttons.  It is an optional thing  only.</p>
 
-<p>Radio buttons and checkbox buttons also have their own set/get API call option besides the standard $.objectSettings();</p>
+<p>checkbox buttons and checkbox buttons have the native change events prevented.  The function, labelPreventSet/labelPreventDefault, is automatically applied to bound events to radio/checkboxes and the checked/uncheck event is handled manually.  This is to prevent the double triggering of bound events and not triggering the checked/unchecked state via specific events.</p>
 
 </div>
 <pre class="code hidden">
@@ -25,6 +25,8 @@ Default Args:
  label			- String
  altLabel		- String
  color			- String
+ nbValue		- String
+ colors			- Array, ['blue', 'red', 'yellow']
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
  state			- String
  template		- Array, [{type:'button'}, {type:'bar'}]
@@ -40,14 +42,6 @@ Default Args:
  children		- String, Raw HTML
  click			- Function
  			- Also Available: mouseenter, mouseleave, hover, mousedown, mouseup, tap, singleTap, doubleTap, longTap, swipe, swipeLeft, swipeRight, swipeUp, swipeDown
-
-
-//Set-Get
-$(element).inputSettings(); => true/false - String - if type text or password
-
-$(element).inputSettings('checked'); => Checks the radio or checkbox
-
-$(element).inputSettings('clear'); => Unchecks - Removes text value if type text or password
 
 
 /* Radio Button Complex Button Variant */
