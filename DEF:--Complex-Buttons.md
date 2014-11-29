@@ -1,7 +1,7 @@
 <div class="description">
 <p>A complex button is a collection of basic button elements within a specialized wrapper.   Complex CSS Active state and the color settings change the complex buttons sub elements, not the wrapper itself.</p>
 
-<p>The parameter 'template' is used to build the structure of the complex button.  The SDK provides some basic layouts under the global variable 'sdkTemplates.numericButtons.typeName'.</p>
+<p>The parameter 'template' is used to build the structure of the complex button.  The SDK provides some basic layouts under the global variable 'sdkTemplates.complexButtons.typeName/sdkTemplates.numericButtons.typeName'.</p>
 
 <p>Complex buttons can have as many caps and blocks as one wants but only one button and one numeric block.  A complex button should be handled as a single unit with events tied to the parent wrapper.  If multiple buttons, numeric blocks or more are wanted, use the children:[] setting and maintain the sub-elements individually.</p>
 
