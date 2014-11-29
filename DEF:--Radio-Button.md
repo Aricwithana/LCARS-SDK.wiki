@@ -24,6 +24,7 @@ Default Args:
  altLabel		- String
  color			- String
  colors			- Array, ['blue', 'red', 'yellow']
+ nbValue		- String
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
  state			- String
  template		- Array, [{type:'button'}, {type:'bar'}]
