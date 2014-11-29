@@ -31,7 +31,7 @@ var LCARS = {
 	        },
 
 	        label: function(args){
-		       //Bind events to created object.
+		       //Add label to object
 	        },
 	},
 	
