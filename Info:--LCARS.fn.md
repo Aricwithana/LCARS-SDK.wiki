@@ -5,7 +5,7 @@
 
 <p>The most important part of the LCARS function expression is the creation calls.  The 'type' variable of a definition references the specific create function.  The SDK provides the base elements LCARS is made from.  Extend the create ability for new elements and full fledged widgets!</p>
 
-<p>Every create function should return the created element.</p>
+<p>Every create function should return the created element, same with the settings.</p>
 </div>
 
 <pre class="code hidden">
@@ -13,19 +13,29 @@
 
 //Example of the LCARS expression
 var LCARS = {
-	objectDefinition: function(args, setGet, element){
+	definition: function(element, args){
 		//Creates-updates object definition stored globally.
 	},
 
-	setObjectSettings: function(element, args, getSet){
-		//Set parameters on created object.
+	settings:{
+                set:function(element, args){
+		       //Set parameters on created object.
+                },
+
+                get:function(element, arg, args){
+		       //Set parameters on created object.
+                },
+
+	        click: function(args){
+		       //Bind events to created object.
+	        },
+
+	        label: function(args){
+		       //Bind events to created object.
+	        },
 	},
 	
-	eventBinders: function(element, args){
-		//Bind events to created object.
-	},
-	
-	create:{
+	button:function(args){
 		//Built in creation calls	
 	}
 	
