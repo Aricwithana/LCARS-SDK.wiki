@@ -23,8 +23,8 @@
 }
 
 	
-$(element).objectState() => Get
-$(element).objectState('blink'); => Set
-$(element).objectState('remove'); => Remove
+$(element).objectSettings('state') => Get
+$(element).objectSettings({state:'blink'}); => Set
+$(element).objectSettings({state:null}); => Remove
 
 </pre>
