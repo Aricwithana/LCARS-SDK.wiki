@@ -4,7 +4,7 @@ Objects are defined within an object literal.
 
 The most important of the definition is the 'type' argument. This setting is directly tied to the SDK Object Create Logic.
 
-All other arguments are tied to the LCARS.objectDefinition/LCARS.setObjectSettings. When passing CSS selector targets, pass a string with a selector symbol.
+All other arguments are tied to the LCARS.defintion/LCARS.settings. When passing CSS selector targets, pass a string with a selector symbol.
 
 Upon creation, each definition stored within the global variable 'allObjects'. If an element does not have an ID set, one will be dynamically created. All settings for an element are maintained in the stored definition. When an element is removed from the webview with the SDK API, its definition within the global variable is removed.
 
