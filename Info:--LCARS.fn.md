@@ -35,9 +35,15 @@ var LCARS = {
 	        },
 	},
 	
-	button:function(args){
-		//Built in creation calls	
-	}
-	
+	button:{  
+    	create:function(args){
+			//Built in creation calls	
+		},
+        settings:{
+        	label:function(args){
+            	//Overside native setting for this object type.
+            }
+        }
+    }
 }
 </pre>
