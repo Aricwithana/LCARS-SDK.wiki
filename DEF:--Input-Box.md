@@ -27,12 +27,4 @@ Default Args:
  name			- String
  click			- Function
  			- Also Available: mouseenter, mouseleave, hover, mousedown, mouseup, tap, singleTap, doubleTap, longTap, swipe, swipeLeft, swipeRight, swipeUp, swipeDown
-
-
-//Set-Get
-$(element).inputSettings(); => String - if type text or password
-
-$(element).inputSettings('clear'); => Removes text value if type text or password
-
-
 </pre>
