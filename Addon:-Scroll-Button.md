@@ -1,4 +1,4 @@
-<p>A complex duo button with stylized labels.  Pass the target to scroll and the amount to scroll with each fire.</p><p>If no template parameter is passed the default will be utilized.</p>
+<p>A complex duo button with stylized labels.  Pass the target to scroll and the amount to scroll with each fire.</p><p>If no template parameter is passed the default vertical version will be utilized.</p>
 
 
 
