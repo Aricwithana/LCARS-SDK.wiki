@@ -1,6 +1,6 @@
 <p>This addon creates a horizontal or vertical bar with a cap which animates based upon the passed value.  If the setting labelLink is enabled, the current label in use will auto update with the value number.</p>
 
-<p>The bar works with a value of 0-100 so convert your number to a percentage.  If using a label ad a min-width of the child bar element (25px is a SDK standard).</p>
+<p>The bar works with a value of 0-100 so convert your number to a percentage.  A min-width/height of the child bar element of 40px is the SDK standard.</p>
 
 <p>Do not use the altLabel option with levelbars, only the Label setting is utilized here.</p>
 
