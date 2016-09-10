@@ -12,13 +12,13 @@
  * orient		- String - 'vertical'
  * color		- String
  * level		- Int - percentage
- * labelLink            - Boolean - true
+ * labelLink            - String - 'label', 'altlabel'
  * template		- Array, {type:'wrapper', class:'sdk widget levelBar typeA', children:[{type:'bar'}, {type:'cap'}]} - sdkAddonTemplates.levelBar.typeA
 		
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'levelBar', label:50, color:'primary4', level:50}
+var def = {type:'levelBar', label:'50', color:'bg-blue-1', level:50, labelLink:'label'}
 
 //Create Object from Definition
 $(def).createObject({});
