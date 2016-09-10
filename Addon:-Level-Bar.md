@@ -2,7 +2,7 @@
 
 <p>The bar works with a value of 0-100 so convert your number to a percentage.  A min-width/height of the child bar element of 40px is the SDK standard.</p>
 
-<p>Do not use the altLabel option with levelbars, only the Label setting is utilized here.</p>
+<p>If no template parameter is supplied the default will be utilized.</p>
 
 
  * type                 - String, REQUIRED - 'levelBar'
@@ -13,7 +13,7 @@
  * color		- String
  * level		- Int - percentage
  * labelLink            - String - 'label', 'altlabel'
- * template		- Array, {type:'wrapper', class:'sdk widget levelBar typeA', children:[{type:'bar'}, {type:'cap'}]} - sdkAddonTemplates.levelBar.typeA
+ * template		- Array, {type:'wrapper', class:'sdk widget levelBar typeA', children:[{type:'bar'}, {type:'cap'}]} - LCARS.templates.sdk.levelBar.typeA
 		
 
 <pre class="code hidden">
