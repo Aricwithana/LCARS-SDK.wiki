@@ -1,13 +1,13 @@
-<p>Elbows are the signature element of the LCARS design.  CSS does not provide an inverse-border-radius setting so elbows are created similar to complex buttons.  Inside an elbow are two elements, a 'bar' and an 'inner radius'.</p>
+<p>Elbows are the signature element of the LCARS logic methodology.  CSS does not provide an inverse-border-radius setting so elbows are created similar to complex buttons.  Inside an elbow are two elements, a bar and within that bar, a block (which the block provides the inner-radius visual).</p>
 
 <p>There are four types of elbow orientation, each with an 'ALT' variant.</p>
 
-<p>Elbows come with a basic default sizing and can be changed via their settings.  Currently there is only 'medium/small/base/large'.  There will be a extra large in the near future. Base is a projects 'custom' elbow developed specifically for that project.  SDK Base is a standard 60px height so the outer radius is a 60px border-radius and modified inner radius.</p>
+<p>Elbows come with a basic default sizing and can be changed via their settings.  Outside the default setting there are four options - 'large / medium / base / small'  Base is generally a projects 'custom' elbow developed specifically for that project.  SDK Base is a standard 60px height so the outer radius is a 60px border-radius and modified inner radius.</p>
 
 </div>
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'elbow', label:'Warp', color:'Blue', version:'bottomLeft', click:gotoWarp, tap:gotoWarp}
+var def = {type:'elbow', label:'Warp', color:'bg-blue-1', version:'bottom-left', click:gotoWarp, tap:gotoWarp}
 
 //Create Object from Definition
 $(def).createObject({});
@@ -16,7 +16,8 @@ Default Args:
 
  type			- String, REQUIRED, 'elbow'
  id			- String
- version		- String, 'topLeft/topRight/bottomLeft/bottomRight/topLeftAlt/topRightAlt/bottomLeftAlt/bottomRightAlt/
+ version		- String, 'top-left / top-right / bottom-left / bottom-right'
+ orient - String, 'vertical'
  label			- String
  altLabel		- String
  color			- String
