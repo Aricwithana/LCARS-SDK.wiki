@@ -1,4 +1,4 @@
-<p>A complex duo button with stylized labels.  Pass the target to scroll and the amount to scroll with each fire.</p>
+<p>A complex duo button with stylized labels.  Pass the target to scroll and the amount to scroll with each fire.</p><p>If no template parameter is passed the default will be utilized.</p>
 
 
 
@@ -11,7 +11,7 @@
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'scrollButton', target:'#wpr_iholdContent', step:65, color:'grey', template:sdkAddonTemplates.scrollButton.typeAV}
+var def = {type:'scrollButton', target:'#wpr_iholdContent', step:65, color:'bg-blue-1', template:sdkAddonTemplates.scrollButton.typeAV}
 
 //Create Object from Definition
 $(def).createObject({appendTo:'body'});
