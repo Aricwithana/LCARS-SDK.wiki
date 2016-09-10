@@ -3,6 +3,8 @@
 
 <p>Labels can be applied to bars but for maintaining an interaction pattern, bars should not have mouse/touch events in place.  There is no CSS active state in place for that reason.</p>
 
+<p>If no size parameter set, default size will be applied.</p>
+
 </div>
 <pre class="code hidden">
 //Sample Definitions
@@ -18,7 +20,7 @@ $(def).createObject({});
  altLabel		- String
  color			- String
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
- size			- String, 'half, large'
+ size			- String, 'tiny, small, medium, large, xlarge'
  state			- String
  noTransition		- Boolean, true
  noEvent		- Boolean, true
