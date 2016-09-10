@@ -6,7 +6,7 @@
  * id		- String
  * target	- String - '#wpr_iholdContent > .content' - Element to scroll the contents of.
  * step	        - Int - Value to scroll by.
- * template     - Array or premade like: sdkAddonTemplates.scrollButton.typeAV
+ * template     - Array or premade like: LCARS.templates.sdk.scrollButton.typeAV
 		
 
 <pre class="code hidden">
