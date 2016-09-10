@@ -11,7 +11,7 @@
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'scrollButton', target:'#wpr_iholdContent', step:65, color:'bg-blue-1', template:LCARS.templates.sdk.levelBar.typeA}
+var def = {type:'scrollButton', target:'#wpr_iholdContent', step:65, color:'bg-blue-1', template:LCARS.templates.sdk.scrollButton.typeAV}
 
 //Create Object from Definition
 $(def).createObject({appendTo:'body'});
