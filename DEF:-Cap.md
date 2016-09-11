@@ -4,7 +4,7 @@
 </div>
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'cap', appendTo:'body', color:'blue'}
+var def = {type:'cap', appendTo:'body', color:'bg-blue-1'}
 
 //Create Object from Definition
 $(def).createObject({});
