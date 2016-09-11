@@ -1,17 +1,17 @@
 <div class="description">
-<p>Currently provided are two types of titles, default (large) and half.  Large titles are header text.  Half Titles take up the standard bar height of 30px.</p>
+<p>Currently provided are two types of titles, default (large) and small.  Large titles are header text.  Half Titles take up the standard bar height of 30px.</p>
 
 </div>
 <pre class="code">
 //Sample Definitions
-var def = {type:'title', text:'COMM SYSTEMS', appendTo:'body', color:'blue'}
+var def = {type:'title', text:'COMM SYSTEMS', appendTo:'body', color:'bg-blue-1'}
 
 //Create Object from Definition
 $(def).createObject({});
  
  type			- String, REQUIRED, 'title'
  id			- String
- version                - String, 'half'
+ version                - String, 'large / small'
  label			- String
  text			- String
  altLabel		- String
