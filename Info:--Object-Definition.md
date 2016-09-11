@@ -1,6 +1,6 @@
-Objects are defined within an object literal.
+Objects are defined as simple javascript objects or proper JSON syntax.
 
-`{type:'button', id:'elementID', appendTo:'#customWrapper', label:':Label Text', color:'light blue'}`
+`{type:'button', id:'elementID', appendTo:'#customWrapper', label:':Label Text', color:'bg-blue-1'}`
 
 The most important of the definition is the 'type' argument. This setting is directly tied to the SDK Object Create Logic.
 
@@ -15,7 +15,7 @@ All objects are put into the global array as a singleton definition. As an examp
 
 	btn_LCARS:{
 		type:'button',
-		color:'red',
+		color:'bg-red-1',
 		appendTo:'#customWrapper',
 		label:'alert',
 		click:swapAlerts,
@@ -23,10 +23,10 @@ All objects are put into the global array as a singleton definition. As an examp
 	},
 	elbow_hideUI:{
 		type:'elbow',
-		color:'blue',
+		color:'bg-blue-1',
 		appendTo:'.templateFrame.typeA .dialog.typeB',
 		label:'hide ui',
-		version:'topLeft',
+		version:'top-left',
 		click:hideUI,
 		tap:hideUI
 	}
@@ -39,6 +39,6 @@ All objects are put into the global array as a singleton definition. As an examp
 `//Retrieve full definition via $.fn`<br>
 `$(element).getDefinition(); => Get {} else false`<br>
 
-`//Retrieve direct chilren via $.fn`<br>
-`$(element).getChildren(); => Array - [{type:'button', label:'bleh'}, {type:'block', color:'red'}] - Returns children definitions `<br>
+`//Retrieve direct children via $.fn`<br>
+`$(element).getChildren(); => Array - [{type:'button', label:'bleh'}, {type:'block', color:'bg-red-1'}] - Returns children definitions `<br>
 `$(element).getChildren(true); => Array - ['block_13', 'btn_ClickMe'] - Returns children IDs `<br>
