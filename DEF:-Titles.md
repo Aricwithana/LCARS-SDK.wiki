@@ -4,7 +4,7 @@
 </div>
 <pre class="code">
 //Sample Definitions
-var def = {type:'title', text:'COMM SYSTEMS', appendTo:'body', color:'bg-blue-1'}
+var def = {type:'title', text:'COMM SYSTEMS', appendTo:'body', color:'text-blue-1'}
 
 //Create Object from Definition
 $(def).createObject({});
