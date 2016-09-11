@@ -4,7 +4,7 @@
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'bracket', template:sdkTemplates.brackets.typeA, id:'plasmaConstrictor'}
+var def = {type:'bracket', template:LCARS.templates.sdk.bracket.typeA, id:'plasmaConstrictor'}
 
 //Create Object from Definition
 $(def).createObject({});
