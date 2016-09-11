@@ -1,5 +1,5 @@
 <div class="description">
-<p>Caps are used to end layout or content.  There is a size variant 'small' for caps that end at a bar instead of the default button height size.  There generally are no children within a cap element, nor mouse/touch events.  The 'version' parameter rounds the cap.</p>
+<p>Caps are used to end layout or content. There generally are no children within a cap element, nor mouse/touch events.  A label can be applied until the element is too small to support a label.  When the size parameter is not utilized it will generate the default 60px height cap.</p>
 
 </div>
 <pre class="code hidden">
@@ -14,9 +14,9 @@ $(def).createObject({});
  label			- String
  altLabel		- String
  color			- String
- version		- String, 'left/right'
+ version		- String, 'left / right'
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
- size			- String, 'small'
+ size			- String, 'tiny / small / medium / large / xlarge'
  state			- String
  noTransition		- Boolean, true
  noEvent		- Boolean, true
