@@ -3,13 +3,23 @@
 
 <p>Slimmed templates are used for complex buttons and their variants.  This is due to that the parent container is maintained within the LCARS.create logic.  These slimmed templates just need the included elements to generate.</p>
 
-<p>The SDK provides two variables:  sdkTemplates and sdkAddonTemplates.  The first are templates that are just basic layout structure while the latter are template used specifically for addons.  Basic layout templates can just be used as a reference point for developers to create your own.</p>
+<p>The SDK provides a prototype path to house templates: </p>
+
+<p>LCARS.templates.x.x.x</p>
+
+<p>LCARS.templates.groupName.elementName.elementType</p>
+
+<p>LCARS.templates.sdk.buttons.radioText.typeBR</p>
+
+<p>
+The group name is the most important part about the template paths.  This will allow multiple template variations without conflict between user created content.
+</p>
 </div>
 
 <pre class="code hidden">
 //Slimmed Template examples.
 var complexButtons = {
-        typeA:[{type:'button', version:'tabLeft'}, {type:'block'}],
+        typeA:[{type:'button', version:'left'}, {type:'block'}],
         typeAR:[{type:'block'}, {type:'button', version:'tabRight'}],
         typeB:[{type:'cap', version:'left'}, {type:'button'}],
         typeBR:[{type:'button'}, {type:'cap', version:'right'}],
