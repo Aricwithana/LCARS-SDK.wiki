@@ -4,7 +4,7 @@
 
 <pre class="code hidden">
 //Sample Definitions
-var def = {type:'inputBox', text:'INPUT VALUE HERE', appendTo:'body'}
+var def = {type:'textInput', text:'INPUT VALUE HERE', appendTo:'body'}
 
 //Create Object from Definition
 $(def).createObject({});
