@@ -14,7 +14,7 @@ Default Args:
  type			- String, REQUIRED, 'textInput'
  id			- String
  password               - Boolean, true
- value                   - String, Text Content of input.
+ text                   - String, Text Content of input.
  color			- String
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
  state			- String
