@@ -3,7 +3,7 @@
 </div>
 <pre class="code">
 //Sample Definition
-var def = {type:'button', label:'Alert Status', altLabel:'Blue', appendTo:'body', version:'tabLeft', click:swapAlerts, tap:swapAlerts}
+var def = {type:'button', label:'Alert Status', altLabel:'Blue', appendTo:'body', color:'bg-blue-1', version:'left', click:swapAlerts, tap:swapAlerts}
 
 //Create Object from Definition
 $(def).createObject({});
@@ -12,7 +12,7 @@ $(def).createObject({});
 
  type         - String, REQUIRED, 'button'
  id           - String
- version      - String, 'pill/tabRight/tabLeft'
+ version      - String, 'pill/right/left'
  label        - String
  altLabel     - String
  color        - String
