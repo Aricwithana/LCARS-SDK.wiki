@@ -1,7 +1,7 @@
 <div class="description">
 <p>A checkbox button is a specialized complex button.  When the element is created a mouse/touch event is attached to handle the checked state automatically.</p>
 
-<p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'LCARS.templates.sdk.buttons.complex.typeName/LCARS.templates.sdk.buttons.complexText.typeName'.</p>
+<p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'LCARS.templates.sdk.buttons.checkbox.typeName/LCARS.templates.sdk.buttons.checkboxText.typeName'.</p>
 
 <p>Since a checkbox button is a complex button, apply the same techniques.</p>
 
