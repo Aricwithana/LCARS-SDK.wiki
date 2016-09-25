@@ -4,7 +4,7 @@
 
 <pre class="code">
 //Sample Definitions
-var def = {type:'block', appendTo:'body', color:'blue'}
+var def = {type:'block', appendTo:'body', color:'bg-blue-1'}
 
 //Create Object from Definition
 $(def).createObject({});
@@ -14,6 +14,7 @@ $(def).createObject({});
  label			- String
  altLabel		- String
  color			- String
+ size			- String, xlarge/large/medium/small/tiny
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
  state			- String
  noTransition		- Boolean, true
