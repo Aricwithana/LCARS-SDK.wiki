@@ -1,5 +1,7 @@
 <div class="description">
 <p>Buttons are one of the most basic elements of LCARS.  The come in a variety of types, sizes and colors.  Each button has two label options, as do most elements, positioned at the top and bottom.</p>
+
+<p>Also provided is an 'endcap' variant.  There is currently only one size 'large' provided. Reference the Visual Guide provided with the LCARS SDK library for reference.</p>
 </div>
 <pre class="code">
 //Sample Definition
@@ -13,6 +15,8 @@ $(def).createObject({});
  type         - String, REQUIRED, 'button'
  id           - String
  version      - String, 'pill/right/left'
+ endcap       - Boolean, true
+ size         - String, REQUIRED FOR ENDCAP, 'large'
  label        - String
  altLabel     - String
  color        - String
