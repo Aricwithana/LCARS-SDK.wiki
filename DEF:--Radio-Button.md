@@ -1,8 +1,8 @@
 <p>A radio button is a specialized complex button.  When the element is created a mouse/touch event is attached to handle the checked state automatically.  Use then name setting to attach radios into a group as normal.</p>
 
-<p>The parameter 'template' is used to build the structure of the checkbox button.  The SDK provides some basic layouts under the global variable 'LCARS.templates.sdk.buttons.radio.typeName/LCARS.templates.sdk.buttons.radioText.typeName'.</p>
+<p>The parameter 'template' is used to build the structure of the radio button.  The SDK provides some basic layouts under the global variable 'LCARS.templates.sdk.buttons.radio.typeName/LCARS.templates.sdk.buttons.radioText.typeName'.</p>
 
-<p>Since a checkbox button is a complex button, apply the same techniques.</p>
+<p>Since a radio button is a complex button, apply the same techniques.</p>
 
 <p>Included with the SDK is the 'check' block.  This is a block which has a default CSS setting to change style when the checkbox button is checked vs unchecked.  This is not required to be used for any element or just a plain button can be styled to display selection.  This allows for all kinds of styles and visual changes for radio buttons.  It is an optional thing  only.</p>
 <pre class="code hidden">
