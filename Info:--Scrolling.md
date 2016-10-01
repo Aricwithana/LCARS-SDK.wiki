@@ -2,7 +2,7 @@
 
 <p>Step argument is a pixel value.  Target pass an array of targets. </p>
 
-<p>CSS Scrollbars have been disabled in all the browsers that support such a feature.  For multi-browser or for fancier scrolling utilize the following, very awesome 3rd party plugin:  [http://idangero.us/swiper/](http://idangero.us/swiper/)</p>
+<p>CSS Scrollbars have been disabled in all the browsers that support such a feature.  For multi-browser or for fancier scrolling utilize the following, very awesome 3rd party plugin: http://idangero.us/swiper/</p>
 
 <pre>
 $(element).scrollingUp({step:250, target:['body']});
