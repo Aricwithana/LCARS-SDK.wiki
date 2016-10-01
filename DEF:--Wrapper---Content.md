@@ -1,5 +1,5 @@
 <div class="description">
-<p>Wrappers do as they are named.  Apply a version arg of 'row/column/content' to have special settings.</p>
+<p>These are generic parent containers.  No special classes have been applied to the parent or the children.</p>
 
 </div>
 <pre class="code hidden">
@@ -9,9 +9,8 @@ var def = {type:'wrapper', flex:'h', appendTo:'body', id:'wpr_topLevel'}
 //Create Object from Definition
 $(def).createObject({});
  
- type			- String, REQUIRED, 'wrapper'
+ type			- String, REQUIRED, 'wrapper/content'
  id			- String
- version		- String, 'row/column/content'
  attrs			- Array, [{attr:'target', value:'_blank'}, {attr:'data-linkto', value:'.content'}]
  noTransition		- Boolean, true
  noEvent		- Boolean, true
