@@ -1,10 +1,10 @@
 <div class="description">
-<p>Columns and rows are exactly what they say they are.  Each has additional settings to handle the standard </p>
+<p>Columns and rows are exactly what they say they are.  Both provide a standard spacing pattern which can be changed per row/column or universally.  Rows, by default, is a flex parent to allow for the horizontal layout.  In reverse columns do not provide flex settings by default.</p>
 
 </div>
 <pre class="code hidden">
 //Sample Definitions
-var colum = {type:'column', flex:'v', appendTo:'body'}
+var colum = {type:'column', appendTo:'body'}
 var row = {type:'row', flex:'h', appendTo:'body'}
 
 //Create Object from Definition
