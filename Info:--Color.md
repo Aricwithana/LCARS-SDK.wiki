@@ -10,7 +10,7 @@
 
 <p>There is an optional color theme provided width the SDK called the USS Not Affiliated, Aricwithana's personal color theme.  The theme utilizes eight primary colors (blue/green palette), and a couple of specific red and grey accessory colors.  Also included is a red alert variant when the class 'red-alert' is applied to the top most level of the interface.</p>
 
-<p>Provided within the API is the function call LCARS.colorGen which, when passed an array of color values and will return a random color from the array.</p>
+<p>Provided within the API is the function call LCARS.colorGen and LCARS.colorGroupGen which, when passed an array of color values and will return a random color from the array.  LCARS.colorGroupGen requires the color array and number of colors requested in an returned array.</p>
 
 <pre class="code hidden">
 /* Default Color CSS within lcarssdk.css */
@@ -53,4 +53,7 @@ $(element).objecSettings({color:LCARS.colorGen(colorArray)}); => Set randomly se
 $(element).objecSettings({color:LCARS.colorGen(colorArray).replace('bg-', 'text-')}); => Set randomly selected color and swap it for a text color
 
 $(element).objecSettings({color:null}); => Remove
+
+LCARS.colorGen(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4']); => Returns a single string selection from passed array.
+LCARS.colorGenGroup(['bg-blue-1', 'bg-green-3', 'bg-green-2', 'bg-blue-4'], 2); => Returns an array with a selection of colors matching the passed amount. ex: ['bg-green-3', 'bg-blue-4']
 </pre> 
