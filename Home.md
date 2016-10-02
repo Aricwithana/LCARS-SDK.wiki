@@ -1,7 +1,16 @@
 Wiki Guide 16276.31 (SDK 3.1.0)
  
-The LCARS SDK Code core uses a simple API to create and manipulate elements.  While LCARS design sways depending on the series, the SDK provides a built-in base methodology that can be overwritten with minimal CSS.
+The LCARS SDK comes in three parts:
 
-The Code core API tries not to be possessive over naming but there are a few co-opted terms used for built in features.
+1. Illustrator files for mockups and direct sizing porting.
+2. Base CSS which is the minimal requirement to utilize the LCARS methodology.
+3. JS API which is optional but useful for creating, managing and maintaining the interfaces.
 
+The wiki assumed the JS API is utilized but all the classes and options are presented for any hardcoding of an interface.  
+
+Provided with the LCARS SDK are three built interfaces: 
+
+1. Random Color Generator - New color selection after every refresh and auto sizes with the built in zoom function.
+2. Hardcoded - Same layout as the Color Generator but is hardcoded html with all JS removed.  Only powered by CSS.
+3. Visual Guide - A reference and testing setup for all elements and their variants.
 
