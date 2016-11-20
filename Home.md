@@ -1,4 +1,4 @@
-Wiki Guide 16276.31 (SDK 3.1.0)
+Wiki Guide 16276.31 (SDK 3.1.1)
  
 The LCARS SDK comes in three parts:
 
@@ -13,4 +13,8 @@ Provided with the LCARS SDK are three built interfaces:
 1. Random Color Generator - New color selection after every refresh and auto sizes with the built in zoom function.
 2. Hardcoded - Same layout as the Color Generator but is hardcoded html with all JS removed.  Only powered by CSS.
 3. Visual Guide - A reference and testing setup for all elements and their variants.
+
+*NOTE*
+
+When viewing interfaces in Firefox locally the font does not render correctly.  You must change the security.fileuri.strict_origin_policy to false in about:config but then your filesystem is exposed so use with caution. 
 
