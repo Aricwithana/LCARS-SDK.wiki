@@ -1,6 +1,8 @@
-<div class="description">
-<p><strong>Return:</strong>  Active Prototype Instance of the created object.</p>
+## New Element Object
 
+<div class="description">
+<p><strong>Return:</strong>  New Constructor Prototype Instance Reference of the created object stored under:</p>
+`LCARS.active`
 </div>
 
 <pre class="code hidden">
@@ -11,5 +13,8 @@ var element = LCARS.create({type:'button', color:'bg-blue-1', label:'Button'});
 $('body').append( LCARS.create({type:'button', color:'bg-blue-1', label:'Button'}).dom );
 
 //Create From Array - Returns Array of Active Prototype Instances
-var aElements = LCARS.create([{type:'button', color:'bg-blue-1', label:'Button'}, {type:'button', color:'bg-blue-1', label:'Button'}]);
+var aElements = LCARS.create([
+    {type:'button', color:'bg-blue-1', label:'Button'}, 
+    {type:'button', color:'bg-blue-1', label:'Button'}
+]);
 </pre>
