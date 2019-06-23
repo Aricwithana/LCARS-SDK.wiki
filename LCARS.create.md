@@ -2,6 +2,7 @@
 
 <div class="description">
 <p><strong>Return:</strong>  New Constructor Prototype Instance Reference of the created object stored under:</p></div>
+
 `LCARS.active`
 
 
