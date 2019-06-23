@@ -2,9 +2,9 @@
 
 Each element is created using its own prototyped instance.  Prototype naming follows traditional camelCase matched to the file and element class dash(-) naming scheme.
 
-`LCARS.element.button = function(oDef){};`
-`LCARS.element.complexButton = function(oDef){};`
-`../elements/complex-button.js`
+`LCARS.element.button = function(oDef){};`<br>
+`LCARS.element.complexButton = function(oDef){};`<br>
+`../elements/complex-button.js`<br>
 `<div class="complex-button"></div>`
 
 **Included in the LCARS SDK:**
@@ -39,8 +39,8 @@ Each element is created using its own prototyped instance.  Prototype naming fol
 
 Widgets are considered elements even though they are made up of smaller elements.  These are namespaced according to their associated groups.
 
-`LCARS.element.sdk.solidLevelBar = function(oDef){};`
-`../sdk_solid-level-bar/solid-level-bar.js`
+`LCARS.element.sdk.solidLevelBar = function(oDef){};`<br>
+`../sdk_solid-level-bar/solid-level-bar.js`<br>
 `<div class="sdk solid-level-bar></div>`
 
 * default-bar-frame
@@ -52,6 +52,6 @@ Widgets are considered elements even though they are made up of smaller elements
 
 Namespacing interactive widgets is required to prevent any accidental conflicts. Folders should be prefixed with their abbreviation with an underscore and that information placed in an elements create object.  Included widgets with the LCARS SDK are stored under 'sdk_'
 
-`sdk_`
-`../sdk_solid-level-bar/solid-level-bar.js`
+`sdk_`<br>
+`../sdk_solid-level-bar/solid-level-bar.js`<br>
 `{type:'solidLevelBar', namespace:'sdk', color:'bg-blue-1', level:54}`
