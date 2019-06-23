@@ -5,6 +5,7 @@
 
 `LCARS.active['idOfElement']`<br>
 `LCARS.active.idOfElement`<br>
+`log: {data: {…}, receiver: {…}, event: {…}, broadcast: {…}, delete: {…}, …}`
 
 <pre class="code hidden">
 //Basic Usage
