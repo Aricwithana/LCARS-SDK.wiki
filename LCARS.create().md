@@ -1,5 +1,5 @@
 <div class="description">
-<p>**Return:**  Active Prototype Instance of the created object.</p>
+<p><strong>Return:</strong>  Active Prototype Instance of the created object.</p>
 
 </div>
 
