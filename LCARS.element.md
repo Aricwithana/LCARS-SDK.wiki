@@ -12,8 +12,24 @@ Each element is created using its own prototyped instance.  Included in the LCAR
 * elbow
 * html-tag
 * img
-* bar
-* bar
+* oval
+* svg
+* text
+* title
+
+### Semantic & Layout Elements
+* aside
+* column
+* content
+* details
+* footer
+* header
+* main
+* cap
+* cap
+* cap
+
+
 
 
 ## Namespace
