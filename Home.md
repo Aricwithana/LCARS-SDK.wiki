@@ -1,4 +1,4 @@
-Wiki Guide 16323.311 (SDK 3.1.1)
+Wiki Guide 19173.4 (LCARS SDK 4.0.0)
  
 The LCARS SDK comes in three parts:
 
