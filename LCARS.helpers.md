@@ -4,13 +4,23 @@ The LCARS SDK doesn't have checkboxes/radios and instead they are simply a class
 
 Under the LCARS.helpers the Toggle Groups are stored for easy reference.  **Do Not Modify**
 
-`LCARS.helpers.toggleGroups:{group1:{elementID:'elementID', elementID:'elementID'}}`
+`LCARS.helpers.toggleGroups:{toggleGroopName:{elementID:'elementID', elementID:'elementID'}}`
 
 ## Random Color
 
 **Pass:**  Array of Color Name Strings<br>
-**Return:** Color Name String
+**Return:** Random Color Name String
 
 `LCARS.helpers.aRandColor(['bg-blue-1', 'bg-green-3', 'bg-white'])`
 `LCARS.helpers.aRandColor(aColors)`
+`Log: 'bg-green-3'`
+
+## Random Color group
+
+**Pass:**  Array of Color Name Strings<br>
+**Return:** Array of Color Name Strings limited to 
+
+`LCARS.helpers.aRandColorGroup(['bg-blue-1', 'bg-green-3', 'bg-white', 'bg-orange-3', 'bg-green-4'], 2)`
+`LCARS.helpers.aRandColorGroup(aColors, 2)`
+`Log: ['bg-green-3, 'bg-orange-3']`
 
