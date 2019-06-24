@@ -20,7 +20,7 @@ Under the LCARS.helpers the Toggle Groups are stored for easy reference.  **Do N
 **Pass:**  Array of Color Name Strings<br>
 **Return:** Array of Color Name Strings limited to 
 
-`LCARS.helpers.aRandColorGroup(['bg-blue-1', 'bg-green-3', 'bg-white', 'bg-orange-3', 'bg-green-4'], 2)`<br>
+`LCARS.helpers.aRandColorGroup(['bg-blue-1', 'bg-green-3', 'bg-orange-3', 'bg-green-4'], 2)`<br>
 `LCARS.helpers.aRandColorGroup(aColors, 2)`<br>
 `Log: ['bg-green-3, 'bg-orange-3']`
 
