@@ -2,3 +2,31 @@ Pass either the ID of an element/widget instance or the object itself under `LCA
 
 `LCARS.delete('buttonSID0ewokltiq')`<br>
 `LCARS.delete(LCARS.active.buttonSID0ewokltiq)`
+
+<pre>
+
+    {
+        type:'title',
+        color:'text-green-4',
+        text:'16:45:31',
+        style:{'font-size':'50px', 'letter-spacing':'5px', 'margin-top':'0px', 'font-family':'LCARS Block'},
+        receiver:{
+            updateTime:function(time){
+                this.set('text', time);
+
+            }
+        },
+        arrive:function(){
+            lcars.app.systems.clock.init();
+            lcars.app.systems.clock.broadcast[this.data.id] = this.receiver.updateTime;
+        },
+        delete:{
+            removeClockBroadcast:function(){
+                lcars.app.systems.clock.detach(this.data.id); 
+            }
+
+        }
+    },
+
+
+</pre>
