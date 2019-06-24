@@ -4,16 +4,15 @@ Pass either the ID of an element/widget instance or the object itself under `LCA
 `LCARS.delete(LCARS.active.buttonSID0ewokltiq)`
 
 <pre>
-
+//Title Element attached to a Clock system.
     {
         type:'title',
         color:'text-green-4',
-        text:'16:45:31',
-        style:{'font-size':'50px', 'letter-spacing':'5px', 'margin-top':'0px', 'font-family':'LCARS Block'},
+        text:'00:00:00',
+        style:{'font-size':'50px', 'letter-spacing':'5px', 'font-family':'LCARS Block'},
         receiver:{
             updateTime:function(time){
                 this.set('text', time);
-
             }
         },
         arrive:function(){
@@ -21,12 +20,11 @@ Pass either the ID of an element/widget instance or the object itself under `LCA
             lcars.app.systems.clock.broadcast[this.data.id] = this.receiver.updateTime;
         },
         delete:{
-            removeClockBroadcast:function(){
+            detachClock:function(){
                 lcars.app.systems.clock.detach(this.data.id); 
             }
-
         }
-    },
+    }
 
 
 </pre>
