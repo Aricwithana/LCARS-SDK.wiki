@@ -8,7 +8,7 @@ Under the LCARS.helpers the Toggle Groups are stored for easy reference.  **Do N
 
 ## Random Color
 
-**Pass:**  Array of Color Name Strings
+**Pass:**  Array of Color Name Strings<br>
 **Return:** Color Name String
 
 `LCARS.helpers.aRandColor(['bg-blue-1', 'bg-green-3', 'bg-white'])`
