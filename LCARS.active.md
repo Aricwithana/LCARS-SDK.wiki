@@ -1,6 +1,6 @@
 ## Active Elements/Widgets
 
-All generated element/widget instances are stored under
+All generated element/widget instances are stored with the key being the element/widget ID.
 
 `LCARS.active`
 
