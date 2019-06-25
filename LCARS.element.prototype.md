@@ -40,7 +40,7 @@ LCARS.element.blank.prototype = {
     //Required.  Create DOM element and base class
     create: function(oDef) {
         if (oDef.href !== undefined) {
-            var element = $('&lt;a id="' + this.data.id + '" class="blank">&gt;&lt;/a&gt;');
+            var element = $('&lt;a id="' + this.data.id + '" class="blank"&gt;&lt;/a&gt;');
         } else {
             var element = $('&lt;div id="' + this.data.id + '" class="blank"&gt;&lt;/div&gt;');
         }
