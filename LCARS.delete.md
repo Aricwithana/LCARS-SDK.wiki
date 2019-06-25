@@ -21,7 +21,7 @@ Pass either the ID of an element/widget instance or the object itself under `LCA
         },
         delete:{
             detachClock:function(){
-                lcars.app.systems.clock.detach(this.data.id); 
+                delete lcars.app.systems.clock.broadcast[this.data.id];
             }
         }
     }
