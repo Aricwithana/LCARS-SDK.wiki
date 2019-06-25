@@ -2,7 +2,7 @@
 
 Every element/widget starts out with the same core structure. Provided are all the base data points, unique ID generation, set, get and global settings overrides.  Easily extend this structure to provide additional functionality.
 
-<code>
+<pre>
 //Setup LCARS Base Element Prototype Object
 LCARS.element.blank = function(oDef) {
     //Begin Required
@@ -39,9 +39,9 @@ LCARS.element.blank.prototype = {
     //Required.  Create DOM element and base class
     create: function(oDef) {
         if (oDef.href !== undefined) {
-            var element = $('<a id="" + this.data.id + "" class="blank"></a>');
+            var element = $('<a id="' + this.data.id + '" class="blank"></a>');
         } else {
-            var element = $('<div id="" + this.data.id + "" class="blank"></div>');
+            var element = $('<div id="' + this.data.id + '" class="blank"></div>');
         }
         return element;
     },
@@ -77,4 +77,4 @@ LCARS.element.blank.prototype = {
         return this.data[setting];
     }
 };
-</code>
+</pre>
