@@ -13,8 +13,9 @@ All elements should come with the premade setter and getter:
 
 ### attr
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  Dom Attributes`<br>
+`Pass-Set:  object | {'attrName':'attrValue', 'attrName2':'attrValue2'}`
+`Pass-Remove:  object | {'attrName':null}`
 
 ### class
 
