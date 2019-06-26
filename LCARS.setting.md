@@ -36,5 +36,109 @@ All elements should come with the premade setter and getter:
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### Alt Label
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
 
 
