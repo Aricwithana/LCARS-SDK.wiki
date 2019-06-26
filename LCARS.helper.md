@@ -35,7 +35,7 @@ Note:  Zoom is not cross-browser safe.  While it generally provides a higher vis
 
 <pre>
 
-//Attach Scale on Element
+//Attach CSS Zoom on Element
 arrive:function(){
     LCARS.helper.viewportZoom(this.dom, {width:1440, height:1080});
     window.addEventListener("resize", function(){
