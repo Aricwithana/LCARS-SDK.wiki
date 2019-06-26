@@ -6,139 +6,185 @@ All elements should come with the premade setter and getter:
 
 `LCARS.active.elementID.set('settingName', value);`
 
-### Alt Label
+### altLabel
+
+`Sets:  Dom Attribute | data-altLabel="value"`<br>
+`Pass:  String`
+
+### attr
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### class
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### children
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### color
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### colors
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### direction
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### disabled
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### fade
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### flex
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### flexc
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### hidden
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### href
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### html
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### inputValue
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### label
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### name
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### group
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### noEvent
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### noTransition
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### password
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### readOnly
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### size
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### src
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### state
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### style
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### text
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
 
-### Alt Label
+### toggle
 
 `Sets:  Dom Attribute`<br>
 `Pass:  String`
+
+### toggleCheck
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### toggleGroup
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### version
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### arrive
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### leave
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### event
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### receiver
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
+### delete
+
+`Sets:  Dom Attribute`<br>
+`Pass:  String`
+
 
 
