@@ -31,15 +31,21 @@ This setting does not set anything but instead creates the child elements of thi
 
 ### color
 
+For the `text || title` elements there is a built in replace to swap the standard 'bg-' prefix for 'text-'.
+
 `Sets:  DOM Class`<br>
-`Pass-Set:  String`
+`Pass-Set:  String | 'bg-blue-3' || 'text-red-2'`
 `Pass-Remove:  null`
 
 ### colors
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+This setting is generally used to quickly assign color values to child elements within a parent.  Each direct child of the parent, in order, matching indexes to the passed array of color strings.
+
+**Loops through and calls the `color` setting** 
+
+`Sets:  DOM Classes`<br>
+`Pass-Set:  Array | ['bg-blue-3', 'bg-green-1', 'bg-blue-5']`
+`Pass-Remove:  ['bg-blue-3', null, 'bg-blue-5']`
 
 ### direction
 
