@@ -34,7 +34,7 @@ This setting does not set anything but instead creates the child elements of thi
 For the `text || title` elements there is a built in replace to swap the standard 'bg-' prefix for 'text-'.
 
 `Sets:  DOM Class`<br>
-`Pass-Set:  String | 'bg-blue-3' || 'text-red-2'`
+`Pass-Set:  String | 'bg-blue-3' || 'text-red-2'`<br>
 `Pass-Remove:  null`
 
 ### colors
@@ -44,37 +44,35 @@ This setting is generally used to quickly assign color values to child elements 
 **Loops through and calls the `color` setting** 
 
 `Sets:  DOM Classes`<br>
-`Pass-Set:  Array | ['bg-blue-3', 'bg-green-1', 'bg-blue-5']`
+`Pass-Set:  Array | ['bg-blue-3', 'bg-green-1', 'bg-blue-5']`<br>
 `Pass-Remove:  ['bg-blue-3', null, 'bg-blue-5']`
 
 ### direction
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  DOM Class`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### disabled
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  CSS Class - .disabled`<br>
+`Pass:  Boolean`
 
 ### fade
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  CSS Class - .fade`<br>
+`Pass:  Boolean`
 
 ### flex
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  CSS Class - .flex-v || .flex-h`<br>
+`Pass-Set:  String | v || h`<br>
 `Pass-Remove:  null`
 
 ### flexc
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  CSS Class - .flex-c-v|| .flex-c-h`<br>
+`Pass-Set:  String | v || h`<br>
 `Pass-Remove:  null`
 
 ### hidden
