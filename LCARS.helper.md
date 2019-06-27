@@ -52,3 +52,12 @@ arrive:function(){
 }
 
 </pre>
+
+
+## Toggle Check
+
+Only Utilized for the Toggle State pass-through.  Manages toggle states and toggle states of toggle groups.
+
+**Pass:**  DOM Element from Interaction Event, Attached Event Function<br>
+
+`LCARS.helper.toggleCheck(dom, fValue)`
