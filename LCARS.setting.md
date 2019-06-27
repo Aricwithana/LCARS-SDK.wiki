@@ -214,7 +214,9 @@ Allows an element to have a toggle state.  Visual representation is project inde
 
 Attach a function to trigger when an element enters the DOM and another function to trigger when an element leaves the dom.
 
-**Do not use Leave as a substitute for Delete. There is no guarentee the prototype will still exist while the Leave function triggers.  Use Leave as an internal function while an element/widget is functioning.**
+**Functions gets bound to the prototype instance.**
+
+_Do not use Leave as a substitute for Delete. There is no guarentee the prototype will still exist while the Leave function triggers.  Use Leave as an internal function while an element/widget is functioning._
 
 `Pass-Set:  Function`
 `Pass-Remove:  null`
