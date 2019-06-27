@@ -4,7 +4,7 @@ These are general settings that handle adding/removing specific classes or other
 
 All elements should come with the premade setter and getter:
 
-`LCARS.active.elementID.set('settingName', value);`
+`LCARS.active.elementID.set('settingName', value);`<Br>
 `LCARS.active.elementID.get('settingName');`
 
 ### altLabel
@@ -201,13 +201,13 @@ Allows an element to have a toggle state.  Visual representation is project inde
 ### toggleGroup
 
 `Sets:  DOM Attribute | data-toggleGroup="value"`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<Br>
 `Pass-Remove:  null`
 
 ### version
 
 `Sets:  DOM Class`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<Br>
 `Pass-Remove:  null`
 
 ### arrive & leave
@@ -246,6 +246,36 @@ Functions that are looped through when the `LCARS.delete` is called.
 **Functions get bound to the prototype instance.**
 
 `Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>`
+
+## Mouse & Tap Events
+
+* click
+* mouseenter
+* mouseleave
+* mousedown
+* mouseup
+* mousemove
+* mouseout
+* mouseover
+* hover
+
+
+
+* tapend 
+* tapend 
+* tapend 
+* tap 
+* singletap 
+* doubletap 
+* taphold 
+* swipe
+* swipeup
+* swiperight
+* swipedown
+* swipeleft
+* swipeend
+* tap2
+* taphold2
 
 
 
