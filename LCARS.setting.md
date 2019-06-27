@@ -200,45 +200,50 @@ Allows an element to have a toggle state.  Visual representation is project inde
 
 ### toggleGroup
 
-`Sets:  DOM Attribute`<br>
+`Sets:  DOM Attribute | data-toggleGroup="value"`<br>
 `Pass-Set:  String`
 `Pass-Remove:  null`
 
 ### version
 
-`Sets:  DOM Attribute`<br>
+`Sets:  DOM Class`<br>
 `Pass-Set:  String`
 `Pass-Remove:  null`
 
-### arrive
+### arrive & leave
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+Attach a function to trigger when an element enters the DOM and another function to trigger when an element leaves the dom.
+
+**Do not use Leave as a substitute for Delete. There is no guarentee the prototype will still exist while the Leave function triggers.  Use Leave as an internal function while an element/widget is functioning.**
+
+`Pass-Set:  Function`
 `Pass-Remove:  null`
 
-### leave
-
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+https://github.com/uzairfarooq/arrive
 
 ### event
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+General function group.  
+
+**Functions gets bound to the prototype instance.**
+
+`Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>
 
 ### receiver
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+Function group to receive data.  
+
+**Functions gets bound to the prototype instance.**
+
+`Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>
 
 ### delete
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+Functions that are looped through when the `LCARS.delete` is called.  
+
+**Functions get bound to the prototype instance.**
+
+`Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>`
 
 
 
