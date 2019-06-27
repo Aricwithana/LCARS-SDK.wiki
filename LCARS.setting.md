@@ -65,69 +65,68 @@ This setting is generally used to quickly assign color values to child elements 
 
 ### flex
 
-`Sets:  CSS Class - .flex-v || .flex-h`<br>
+`Sets:  CSS Class | .flex-v || .flex-h`<br>
 `Pass-Set:  String | v || h`<br>
 `Pass-Remove:  null`
 
 ### flexc
 
-`Sets:  CSS Class - .flex-c-v|| .flex-c-h`<br>
+`Sets:  CSS Class | .flex-c-v|| .flex-c-h`<br>
 `Pass-Set:  String | v || h`<br>
 `Pass-Remove:  null`
 
 ### hidden
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  CSS Class | .hidden`<br>
+`Pass:  Boolean`
 
 ### href
 
 `Sets:  DOM  Attribute`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### html
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+Empties the element and appends the passed html string.  HTML created this way is not tracked or maintained within the LCARS framework.  Best used for dynamic content areas continually updated with raw html.
+
+`Sets:  Creates DOM Objects`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### inputValue
 
 `Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### label
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  DOM Attribute | data-altLabel="value"`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### name
 
 `Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### group
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  DOM Attribute | data-group="value"`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### noEvent
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  CSS Class | .no-event`<br>
+`Pass:  Boolean`
 
 ### noTransition
 
-`Sets:  DOM  Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  CSS Class | .no-transition`<br>
+`Pass:  Boolean`
 
 ### password
 
