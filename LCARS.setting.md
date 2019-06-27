@@ -245,9 +245,17 @@ Functions that are looped through when the `LCARS.delete` is called.
 
 **Functions get bound to the prototype instance.**
 
-`Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>`
+`Pass-Set:  Object | {functionName:function(){}, functionName:function(){}}`<br>
 
-## Mouse & Tap Events
+## Mouse, Touch & Screen Events
+
+Mouse/Tap/Screen events are where the majority of jQuery is utilized in the LCARS SDK.  Only use Mouse events when there is no concern for device/input variation.
+
+For touch events:  https://github.com/benmajor/jQuery-Touch-Events
+
+**Functions 'this' are bound to the prototype instance.**
+
+`Pass-Set:  Function `
 
 * click
 * mouseenter
@@ -259,10 +267,7 @@ Functions that are looped through when the `LCARS.delete` is called.
 * mouseover
 * hover
 
-
-
-* tapend 
-* tapend 
+* tapstart
 * tapend 
 * tap 
 * singletap 
@@ -277,5 +282,8 @@ Functions that are looped through when the `LCARS.delete` is called.
 * tap2
 * taphold2
 
+* scrollstart
+* scrollend
+* orientationchange
 
 
