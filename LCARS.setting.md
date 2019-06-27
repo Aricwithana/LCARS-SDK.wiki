@@ -131,51 +131,72 @@ Empties the element and appends the passed html string.  HTML created this way i
 
 ### password
 
+Turns an Text Input into a Password Input
+
 `Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Pass:  Boolean`
 
 ### readOnly
 
-`Sets:  DOM  Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+Makes an input Read Only
+
+`Sets:  DOM Attribute`<br>
+`Pass:  Boolean`
 
 ### size
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  DOM Class`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### src
 
 `Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### state
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
+`Sets:  DOM Class`<br>
+`Pass-Set:  String`<br>
 `Pass-Remove:  null`
 
 ### style
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+`Sets:  Inline CSS`<br>
+`Pass-Set:  object | {'style-name':'value', 'max-height':'190px'}`<br>
+`Pass-Remove:  object | {'style-name':false}`
 
 ### text
 
-`Sets:  DOM Attribute`<br>
+`Sets:  DOM Content`<br>
 `Pass-Set:  String`
 `Pass-Remove:  null`
 
 ### toggle
 
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
+Allows an element to have a toggle state.  Visual representation is project independent.  Toggle state will only toggle if a mouse/touch event is attached to the element.  For 'eyecandy' switches simply attach an empty function to the click event.
+
+**Events That Accept Toggle Action:**
+
+* click
+* mouseup
+* tapend 
+* tap 
+* singletap 
+* doubletap 
+* taphold 
+* swipe
+* swipeup
+* swiperight
+* swipedown
+* swipeleft
+* swipeend
+* tap2
+* taphold2
+
+`Sets:  CSS Class | .toggle`<br>
+`Pass:  Boolean`
 
 ### toggleCheck
 
