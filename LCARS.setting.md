@@ -177,6 +177,9 @@ Makes an input Read Only
 
 Allows an element to have a toggle state.  Visual representation is project independent.  Toggle state will only toggle if a mouse/touch event is attached to the element.  For 'eyecandy' switches simply attach an empty function to the click event.
 
+`Sets:  CSS Class | .toggle`<br>
+`Pass:  Boolean`<br>
+
 **Events That Accept Toggle Action:**
 
 * click
@@ -194,15 +197,6 @@ Allows an element to have a toggle state.  Visual representation is project inde
 * swipeend
 * tap2
 * taphold2
-
-`Sets:  CSS Class | .toggle`<br>
-`Pass:  Boolean`
-
-### toggleCheck
-
-`Sets:  DOM Attribute`<br>
-`Pass-Set:  String`
-`Pass-Remove:  null`
 
 ### toggleGroup
 
