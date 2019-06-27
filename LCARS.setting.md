@@ -5,6 +5,7 @@ These are general settings that handle adding/removing specific classes or other
 All elements should come with the premade setter and getter:
 
 `LCARS.active.elementID.set('settingName', value);`
+`LCARS.active.elementID.get('settingName');`
 
 ### altLabel
 
