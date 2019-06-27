@@ -218,7 +218,7 @@ Attach a function to trigger when an element enters the DOM and another function
 
 _Do not use Leave as a substitute for Delete. There is no guarentee the prototype will still exist while the Leave function triggers.  Use Leave as an internal function while an element/widget is functioning._
 
-`Pass-Set:  Function`
+`Pass-Set:  Function`<Br>
 `Pass-Remove:  null`
 
 https://github.com/uzairfarooq/arrive
