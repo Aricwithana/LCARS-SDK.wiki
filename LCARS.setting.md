@@ -8,184 +8,218 @@ All elements should come with the premade setter and getter:
 
 ### altLabel
 
-`Sets:  Dom Attribute | data-altLabel="value"`<br>
+`Sets:  DOM Attribute | data-altLabel="value"`<br>
 `Pass:  String`
 
 ### attr
 
-`Sets:  Dom Attributes`<br>
+`Sets:  DOM Attributes`<br>
 `Pass-Set:  object | {'attrName':'attrValue', 'attrName2':'attrValue2'}`<br>
 `Pass-Remove:  object | {'attrName':null}`
 
 ### class
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Class`<br>
+`Pass-Set:  object | {'className':true, 'className2':true}`<br>
+`Pass-Remove:  object | {'className2':false}`
 
 ### children
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+This setting does not set anything but instead creates the child elements of this element.  The setting is recursive so it will continue to loop until there are no more children to create.
+
+`Pass:  Array of Objects | [{type:'button'}, {type:'button'}, {type:'row', children:[{...}]}]`
 
 ### color
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Class`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### colors
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### direction
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### disabled
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### fade
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### flex
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### flexc
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### hidden
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### href
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM  Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### html
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### inputValue
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### label
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### name
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### group
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### noEvent
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### noTransition
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM  Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### password
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### readOnly
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM  Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### size
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### src
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### state
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### style
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### text
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### toggle
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### toggleCheck
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### toggleGroup
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### version
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### arrive
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### leave
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### event
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### receiver
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 ### delete
 
-`Sets:  Dom Attribute`<br>
-`Pass:  String`
+`Sets:  DOM Attribute`<br>
+`Pass-Set:  String`
+`Pass-Remove:  null`
 
 
 
