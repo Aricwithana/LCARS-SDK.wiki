@@ -1,6 +1,6 @@
 ## General Information
 
-All basic elements have default base settings and then a collection of CSS classes, maintained by the elements settings, to adjust formatting and styling.  
+All basic elements have default base settings and then a collection of CSS classes, maintained by the elements settings, to adjust formatting and styling.  The majority of settings will apply to each element and only specific settings that provide specialized styling based on the setting class will be displayed below.
 
 ### Bar
 
@@ -38,11 +38,11 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 `{type:'complexButton', children:[{...}, {...}, {...}]}`<br>
 `{colors:['array', 'of', 'color', 'strings'}`
 
+### Elbow
 
 
 ### Style Elements
 
-* elbow
 * html-tag
 * img
 * oval
