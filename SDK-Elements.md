@@ -1,1 +1,81 @@
-test
+## General Information
+
+All basic elements have default base settings and then a collection of CSS classes, maintained by the elements settings, to adjust formatting and styling.  
+
+### Bar
+
+Small and Tiny sizing the label and altLabel are hidden by default.
+
+`{type:'bar', color:'bg-blue-1', label:'14', size:'medium'}`<br>
+`{size:'xlarge | large | medium | small | tiny'}`
+
+### Block
+
+Generally non-mouse/touch interactive.
+
+`{type:'block', color:'bg-blue-1', label:'14'}`<br>
+`No Special Settings`
+
+### Button
+
+`{type:'button', color:'bg-blue-1', label:'14', altLabel:'Energy Level'}`<br>
+`{version:'round | round-right | round-left'}`
+
+### Cap
+
+Label and altLabel will be hidden by default on the small, medium and tiny sizing.
+
+`{type:'cap', color:'bg-blue-1', version:'round-right', size:'medium'}`<br>
+`{size:'round | round-right | round-left'}`
+`{size:'xlarge | large | medium | small | tiny'}`
+
+### Complex Button
+
+These buttons are a parent container with child elements:  Buttons, Blocks, Text, Caps & Child Complex Buttons.
+
+Mouse/Touch events can be applied to the parent wrapper when passed through its settings definition or can be attached to individual elements. Nesting of Complex Buttons within complex buttons is perfectly acceptable.
+
+`{type:'complexButton', children:[{...}, {...}, {...}]}`<br>
+`{colors:['array', 'of', 'color', 'strings'}`
+
+
+
+### Style Elements
+
+* elbow
+* html-tag
+* img
+* oval
+* svg
+* text
+* title
+
+
+## Semantic & Layout Elements
+
+These elements are for layout purposes and mainly exist for more efficient CSS styling. 
+
+### Commonly Used Settings:
+`{flex:'v|h', flexc:'v|h'}` 
+
+### HTML Tag Based
+
+* aside
+* details
+* footer
+* header
+* main
+* nav
+* section
+
+### Class Based 
+
+* column | .column
+* content | .content
+* row | .row
+* wrapper | .wrapper
+
+Column and row elements have default styling applied for child spacing at 5px.  Row elements by default have the flex setting enabled by default through its CSS class.  Override if `display:inline-block;` or `float:left/right` is preferred.
+
+
+
