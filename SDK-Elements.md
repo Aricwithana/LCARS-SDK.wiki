@@ -40,6 +40,12 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 
 ### Elbow
 
+`{type:'elbow', version:'horizontal', direction:'bottom-left', color:'bg-blue-1', label:'LCARS', size:'large'}`<br>
+`{size:'xlarge | large | medium | small | tiny'}`
+`{size:'xlarge | large | medium | small | tiny'}`
+`{size:'xlarge | large | medium | small | tiny'}`
+
+
 
 ### Style Elements
 
