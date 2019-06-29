@@ -24,14 +24,14 @@ Under the LCARS.helpers the Toggle Groups are stored for easy reference.  **Do N
 `LCARS.helper.aRandColorGroup(aColors, 2)`<br>
 `Log: ['bg-green-3, 'bg-orange-3']`
 
-## Viewport Scaler & Zoom
+## Viewport Scale & Zoom
 
 There are two ways to manage the UI viewport without having to be 'Website Responsive'.  Attach either a Zoom or Scale event to the viewport wrapper.  The values calculated are based on the window width/height to the passed UI optimal width/height values.  Max sets a top limit of how far to zoom/scale otherwise the viewport will be both vertically and horizontally centered in the window.
 
 Note:  Zoom is not cross-browser safe.  While it generally provides a higher visual quality when enlarged/shrank it can really only be used in Chromium powered webviews.
 
 `LCARS.helper.viewportZoom(object, {width:1440, height:1080, max:false});`<br>
-`LCARS.helper.viewportScaler(object, {width:1440, height:1080, max:true});`
+`LCARS.helper.viewportScale(object, {width:1440, height:1080, max:true});`
 
 <pre>
 
@@ -45,9 +45,9 @@ arrive:function(){
 
 //Attach Scale on Element
 arrive:function(){
-    LCARS.helper.viewportScaler(this.dom, {width:1440, height:1080});
+    LCARS.helper.viewportScale(this.dom, {width:1440, height:1080});
     window.addEventListener("resize", function(){
-        LCARS.helper.viewportScaler(this.dom, {width:1440, height:1080}); 
+        LCARS.helper.viewportScale(this.dom, {width:1440, height:1080}); 
     });
 }
 
