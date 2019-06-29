@@ -76,6 +76,7 @@ Apply both a background color and a border color.  Default prefix of 'bg-' and '
 	border-color:#ffffff;
 }
 
+/* Blue Alert */
 .blue-alert .bg-color-1,
 .blue-alert .bg-color-1 > *:not([class*="bg-"]){
 	background-color:#ffffff; 
@@ -112,7 +113,6 @@ Apply both a background color and a border color.  Default prefix of 'bg-' and '
 
 <pre><code>
 /* Colors for Text */
-
 .text-color-1{color:#000000;}
 .text-color-2{color:#000000;}
 .text-color-3{color:#000000;}
