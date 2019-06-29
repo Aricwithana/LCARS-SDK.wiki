@@ -144,6 +144,11 @@ Makes an input Read Only
 `Sets:  DOM Attribute`<br>
 `Pass:  Boolean`
 
+### reverse
+
+`Sets:  CSS Class | .reverse`<br>
+`Pass:  Boolean`
+
 ### size
 
 `Sets:  DOM Class`<br>
