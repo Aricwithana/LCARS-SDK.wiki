@@ -40,21 +40,20 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 
 ### Elbow
 
-`{type:'elbow', version:'horizontal', direction:'bottom-left', color:'bg-blue-1', label:'LCARS', size:'large'}`<br>
-`{size:'xlarge | large | medium | small | tiny'}`
-`{size:'xlarge | large | medium | small | tiny'}`
-`{size:'xlarge | large | medium | small | tiny'}`
+`{type:'elbow', direction:'bottom-left', color:'bg-blue-1', label:'LCARS'}`<br>
+`{size:'base | small | medium | large'}`<br>
+`{version:'horizontal | vertical'}`<br>
+`{direction:'top-left | top-right | bottom-right| bottom-left'}`
 
+### HTML Tag
 
+### Img
 
-### Style Elements
+### Oval
 
-* html-tag
-* img
-* oval
-* svg
-* text
-* title
+### Text
+
+### Title
 
 
 ## Semantic & Layout Elements
@@ -62,7 +61,7 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 These elements are for layout purposes and mainly exist for more efficient CSS styling. 
 
 ### Commonly Used Settings:
-`{flex:'v|h', flexc:'v|h'}` 
+`{flex:'v | h', flexc:'v |h '}` 
 
 ### HTML Tag Based
 
@@ -81,7 +80,7 @@ These elements are for layout purposes and mainly exist for more efficient CSS s
 * row | .row
 * wrapper | .wrapper
 
-Column and row elements have default styling applied for child spacing at 5px.  Row elements by default have the flex setting enabled by default through its CSS class.  Override if `display:inline-block;` or `float:left/right` is preferred.
+Column and row elements have default styling applied for child spacing at 5px.  Row elements by default have the flex setting enabled by default through its CSS class.
 
 
 
