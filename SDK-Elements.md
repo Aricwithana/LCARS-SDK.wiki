@@ -55,19 +55,24 @@ This is to generate non-LCARS based DOM elements, like input fields or non-LCARS
 
 ### Img
 
+`{type:'img', src:'../folder-name/image.png'}`<br>
+
 ### Oval
+
+`{type:'oval', color:'bg-blue-1', size:'small'}`<br>
 
 ### Text
 
+`{type:'text', color:'bg-text-1', text:'Some Text'}`<br>
+
 ### Title
 
+`{type:'title', color:'bg-text-1', text:'Some Text'}`<br>
+`{size:'small | half'}`
 
 ## Semantic & Layout Elements
 
 These elements are for layout purposes and mainly exist for more efficient CSS styling. 
-
-### Commonly Used Settings:
-`{flex:'v | h', flexc:'v |h '}` 
 
 ### HTML Tag Based
 
