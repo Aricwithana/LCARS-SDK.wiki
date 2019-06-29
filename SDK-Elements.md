@@ -38,6 +38,8 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 `{type:'complexButton', children:[{...}, {...}, {...}]}`<br>
 `{colors:['array', 'of', 'color', 'strings'}`
 
+### Endcap
+
 ### Elbow
 
 `{type:'elbow', direction:'bottom-left', color:'bg-blue-1', label:'LCARS'}`<br>
