@@ -28,7 +28,7 @@ All elements should come with the premade setter and getter:
 
 This setting does not set anything but instead creates the child elements of this element.  The setting is recursive so it will continue to loop until there are no more children to create.  Additionally, if a DOM string is passed it will simply be appended to the parent element.
 
-`Pass:  Array of Objects | [{type:'button'}, {type:'button'}, {type:'row', children:[{...}]}]`
+`Pass:  Array of Objects | [{type:'button'}, {type:'button'}, {type:'row', children:[{...}]}]`<br>
 `Pass:  String | <div><h2>Some Text</h2></div>`
 
 ### color
