@@ -49,6 +49,10 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 
 ### HTML Tag
 
+This is to generate non-LCARS based DOM elements, like input fields or non-LCARS based templates for data. 
+
+`{type:'htmlTag', tag:'div', children:'<h2>Some Text</h2>'}`<br>
+
 ### Img
 
 ### Oval
