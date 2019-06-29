@@ -79,12 +79,20 @@ These elements are for layout purposes and mainly exist for more efficient CSS s
 * nav
 * section
 
+`{type:'aside', flex:'v', children:[{...},{...},{...}]}`<br>
+`{type:'header', flex:'h', children:[{...},{...},{...}]}`<br>
+`{type:'section', class:{someClass:true}, children:[{...},{...},{...}]}`<br>
+
 ### Class Based 
 
 * column | .column
 * content | .content
 * row | .row
 * wrapper | .wrapper
+
+`{type:'column', flex:'v', children:[{...},{...},{...}]}`<br>
+`{type:'row', flex:'h', children:[{...},{...},{...}]}`<br>
+`{type:'content', class:{someClass:true}, children:[{...},{...},{...}]}`<br>
 
 Column and row elements have default styling applied for child spacing at 5px.  Row elements by default have the flex setting enabled by default through its CSS class.
 
