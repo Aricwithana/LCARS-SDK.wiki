@@ -1,6 +1,17 @@
+## General Information
+
+Apply both a background color and a border color.  Default prefix of 'bg-' and 'text-' are not a hard requirement.  Color naming can be done in different ways.  
+
+<pre><code>
+[class*="bg-"], 
+[class*="bg-"] > *:not([class*="bg-"]){
+	background-color:#999999;
+	border-color:#999999;	
+}
+</code></pre>
 
 
-## Starter CSS
+### Starter CSS
 
 <pre><code>
 /* Color Group */
@@ -34,6 +45,7 @@
 	border-color:#ffffff;
 }
 
+/* Red Alert */
 .red-alert .bg-color-1,
 .red-alert .bg-color-1 > *:not([class*="bg-"]){
 	background-color:#ffffff; 
@@ -93,4 +105,30 @@
 	background-color:#ffffff; 
 	border-color:#ffffff;
 }
+</code></pre>
+
+
+### Text Colors
+
+<pre><code>
+/* Colors for Text */
+
+.text-color-1{color:#000000;}
+.text-color-2{color:#000000;}
+.text-color-3{color:#000000;}
+.text-color-4{color:#000000;}
+.text-color-5{color:#000000;}
+
+.red-alert .text-color-1{color:#000000;}
+.red-alert .text-color-2{color:#000000;}
+.red-alert .text-color-3{color:#000000;}
+.red-alert .text-color-4{color:#000000;}
+.red-alert .text-color-5{color:#000000;}
+
+.blue-alert .text-color-1{color:#000000;}
+.blue-alert .text-color-2{color:#000000;}
+.blue-alert .text-color-3{color:#000000;}
+.blue-alert .text-color-4{color:#000000;}
+.blue-alert .text-color-5{color:#000000;}
+
 </code></pre>
