@@ -13,3 +13,7 @@ Then when creating the widgets definition simply add the secondary setting 'name
 `{type:'solidLevelBar', namespace:'sdk', color:'bg-blue-4', level:15, label:'15'}`
 
 ### Solid Level Bar
+
+{version:'horizontal | vertical'}
+{reverse:boolean}
+
