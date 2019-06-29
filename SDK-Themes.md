@@ -1,3 +1,4 @@
+<pre><code>
 /* Color Group */
 .bg-color-1,
 .bg-color-1 > *:not([class*="bg-"]){
@@ -88,3 +89,4 @@
 	background-color:#ffffff; 
 	border-color:#ffffff;
 }
+</code></pre>
