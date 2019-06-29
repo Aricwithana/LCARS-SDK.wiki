@@ -8,12 +8,13 @@ if(!LCARS.element.sdk){LCARS.element.sdk = {};}
 LCARS.element.sdk.solidLevelBar = function(oDef){...}
 </code></pre>
 
-Then when creating the widgets definition simply add the secondary setting 'namespace' to it.
-
-`{type:'solidLevelBar', namespace:'sdk', color:'bg-blue-4', level:15, label:'15'}`
 
 ### Solid Level Bar
 
-{version:'horizontal | vertical'}
-{reverse:boolean}
+The label and altLabel can display the value of the level bar when a default label value is set.
+
+`{type:'solidLevelBar', namespace:'sdk', color:'bg-blue-4', level:15, label:'15'}`<Br>
+`{level:number}`<Br>
+`{version:'horizontal | vertical'}`<Br>
+`{reverse:boolean}`
 
