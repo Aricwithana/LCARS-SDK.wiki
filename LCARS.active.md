@@ -17,8 +17,7 @@ LCARS.active.buttonSID0ewokltiq
       "id":"buttonSID0ewokltiq",
       "version":"round-left",
       "color":"bg-blue-2",
-      "flexc":"h",
-      "flexC":"h"
+      "flexc":"h"
    },
    "receiver":{},
    "event":{},
