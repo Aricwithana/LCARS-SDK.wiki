@@ -22,12 +22,14 @@ The label and altLabel can display the value of the level bar when a default lab
 
 ### Scroll Button
 
-The label and altLabel can display the value of the level bar when a default label value is set.
+The label and altLabel can display the value of the level bar when a default label value is set.  Page and Amount settings is the pixel value to scroll by or how many pages to scroll by.  Default scroll value if neither is passed is 60px.
 
 `{type:'scrollButton', namespace:'sdk', color:'bg-blue-4', target:'#idOfScrollArea'}`<Br>
 `{target:'#idOfScrollArea | .classOfScrollArea}`<Br>
 `{version:'horizontal | vertical'}`<Br>
 `{reverse:boolean}`
+`{page:number}`
+`{amount:number}`
 
 ### Default Bracket
 
