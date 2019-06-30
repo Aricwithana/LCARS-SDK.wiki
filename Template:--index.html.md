@@ -12,9 +12,6 @@ Since relative patching will change based on an individuals project, below is an
     &lt;meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height, target-densitydpi=device-dpi" /&gt;
 
     &lt;title&gt;LCARS SDK 4.0&lt;/title&gt;
-    &lt;script type="text/javascript" src="file:///android_asset/www/cordova.js"&gt;&lt;/script&gt;
-
-    &lt;!--&lt;base href="/"&gt;--&gt;
 
     &lt;!-- Core JS --&gt;
     &lt;script type="text/javascript" src="lcars-sdk/core/jquery.js"&gt;&lt;/script&gt;
@@ -53,7 +50,7 @@ Since relative patching will change based on an individuals project, below is an
     &lt;script type="text/javascript" src="lcars-sdk/widgets/sdk_scroll-button/scroll-button.js"&gt;&lt;/script&gt;
 
     &lt;!-- Project Specific JS--&gt;        
-    &lt;script type="text/javascript" src="moduleframe.js"&gt;&lt;/script&gt;	   
+    &lt;script type="text/javascript" src="module.js"&gt;&lt;/script&gt;	   
 
     &lt;!-- Core and Widgets CSS--&gt;    
     &lt;link rel="stylesheet" type="text/css" href="lcars-sdk/core/lcars-sdk.css"&gt;
