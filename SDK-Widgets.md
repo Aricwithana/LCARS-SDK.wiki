@@ -18,3 +18,12 @@ The label and altLabel can display the value of the level bar when a default lab
 `{version:'horizontal | vertical'}`<Br>
 `{reverse:boolean}`
 
+### Scroll Button
+
+The label and altLabel can display the value of the level bar when a default label value is set.
+
+`{type:'scrollButton', namespace:'sdk', color:'bg-blue-4', target:'#idOfScrollArea'}`<Br>
+`{target:'#idOfScrollArea | .classOfScrollArea}`<Br>
+`{version:'horizontal | vertical'}`<Br>
+`{reverse:boolean}`
+
