@@ -27,3 +27,21 @@ The label and altLabel can display the value of the level bar when a default lab
 `{version:'horizontal | vertical'}`<Br>
 `{reverse:boolean}`
 
+### Default Bracket
+
+This is a generic bracket 2-column with 'scanning' animation.  
+
+`{type:'defaultBracket', namespace:'sdk', color:'text-blue-1', label:'Bottom Text', altLabel:'Top Text'}`<Br>
+`{content:[{...}, {...}, {...}]}`<Br>
+
+To custom color a default bracket simply follow the template below.  
+<pre><code>
+coloring:{
+    elbow:'bg-green-4',
+    column1:['bg-blue-1', 'bg-green-2', 'bg-blue-1'],
+    column2:['bg-blue-3', 'bg-green-4', 'bg-blue-3'],
+    column3:['bg-blue-1', 'bg-green-2', 'bg-blue-1'],
+    column4:['bg-blue-3', 'bg-green-4', 'bg-blue-3'],
+    animated:'bg-red-1'                                          
+}
+</code></pre>
