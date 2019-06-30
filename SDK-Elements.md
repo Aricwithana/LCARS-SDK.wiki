@@ -47,6 +47,17 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 `{version:'horizontal | vertical'}`<br>
 `{direction:'top-left | top-right | bottom-right| bottom-left'}`
 
+### Endcap
+
+The endcap comes with a default rounding and skew angle.  Override by using the additional settings.  The `offset` setting is utilized because the CSS transform skew will create white space between the child DOM object and the endcap wrapper.
+
+`{type:'endcap', version:'bottom-left', color:'bg-blue-1', label:'LCARS'}`<br>
+`{version:'top-left | top-right| bottom-right| bottom-left |'}`<br>
+`{skew:string | '15deg'}`
+`{offset:string | '15px'}`
+`{roundTop:string | '15px' | '15%'}`
+`{roundBottom:string | '15px' | '15%'}`
+
 ### HTML Tag
 
 This is to generate non-LCARS based DOM elements, like input fields or non-LCARS based templates for data. 
