@@ -52,8 +52,8 @@ This is a basic window framing widget.  It offers two title areas, content area 
 
 **Frame Structure**
 
-<header><cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap></header>
-<content></content>
-<cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap>
-<footer><cap><footerControlsBefore><bar-flex><footerControlsAfter><title><cap></footer>
+`<header><cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap></header>`
+`<content></content>`
+`<cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap>`
+`<footer><cap><footerControlsBefore><bar-flex><footerControlsAfter><title><cap></footer>`
 
