@@ -16,6 +16,7 @@ Each element is created using its own prototyped instance.  Prototype naming fol
 * cap
 * complex-button
 * elbow
+* endcap
 * html-tag
 * img
 * oval
