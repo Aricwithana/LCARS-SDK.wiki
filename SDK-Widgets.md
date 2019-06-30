@@ -29,9 +29,9 @@ The label and altLabel can display the value of the level bar when a default lab
 
 ### Default Bracket
 
-This is a generic bracket 2-column with 'scanning' animation.  
+This is a generic bracket 2-column with 'scanning' animation.  The label setting is the bottom title text and the altLabel is the top title text.  Apply the `color:'text-color-3' setting to change the label's colors.
 
-`{type:'defaultBracket', namespace:'sdk', color:'text-blue-1', label:'Bottom Text', altLabel:'Top Text'}`<Br>
+`{type:'defaultBracket', namespace:'sdk'}`<Br>
 `{content:[{...}, {...}, {...}]}`<Br>
 
 To custom color a default bracket simply follow the template below.  
