@@ -8,6 +8,8 @@ if(!LCARS.element.sdk){LCARS.element.sdk = {};}
 LCARS.element.sdk.solidLevelBar = function(oDef){...}
 </code></pre>
 
+**Widgets should maintain internal element references, global setting overrides and delete cleanup functions.**
+
 
 ### Solid Level Bar
 
@@ -48,7 +50,7 @@ coloring:{
 
 ### Default Bar Frame
 
-This is a basic window framing widget.  It offers two title areas, content area and four button control areas.  Apply the reverse setting to flip the header and footer layout.
+This is a basic window framing widget.  It offers two title areas, content area and four button control areas.  Apply the reverse setting to flip the header and footer layout.  Use the content setting to access the content area.
 
 **Frame Structure**
 
@@ -83,6 +85,8 @@ coloring:{
     footerCapRight:'bg-green-2',  
     footerBar:'bg-blue-3',  
     footerTitle:'bg-green-1',  
-}
+},
+
+content:[{...}, {...}, {...},]
 </code></pre>
 
