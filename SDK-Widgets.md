@@ -34,7 +34,7 @@ This is a generic bracket 2-column with 'scanning' animation.  The label setting
 `{type:'defaultBracket', namespace:'sdk'}`<Br>
 `{content:[{...}, {...}, {...}]}`<Br>
 
-To custom color a default bracket simply follow the template below.  
+To custom color a default bracket simply apply and follow custom setting and template below.  
 <pre><code>
 coloring:{
     elbow:'bg-green-4',
@@ -45,3 +45,15 @@ coloring:{
     animated:'bg-red-1'                                          
 }
 </code></pre>
+
+### Default Bar Frame
+
+This is a basic window framing widget.  It offers two title areas, content area and four button controls.  Apply the reverse setting to flip the header and footer layout.
+
+**Frame Structure**
+
+<pre><header><cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap></header>
+<content></content>
+<cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap>
+<footer><cap><footerControlsBefore><bar-flex><footerControlsAfter><title><cap></footer></pre>
+
