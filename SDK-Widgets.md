@@ -48,11 +48,41 @@ coloring:{
 
 ### Default Bar Frame
 
-This is a basic window framing widget.  It offers two title areas, content area and four button controls.  Apply the reverse setting to flip the header and footer layout.
+This is a basic window framing widget.  It offers two title areas, content area and four button control areas.  Apply the reverse setting to flip the header and footer layout.
 
 **Frame Structure**
 
 `<header><cap><title><headerControlsBefore><bar-flex><headerControlsAfter><cap></header>`<br>
 `<content></content>`<br>
 `<footer><cap><footerControlsBefore><bar-flex><footerControlsAfter><title><cap></footer>`
+
+**Specialized Settings**
+
+<pre><code>
+headerControlsBefore:[
+    {type:'button', color:'bg-blue-1', label:'Text'},
+],
+headerControlsAfter:[
+    {type:'button', color:'bg-green-2', label:'Text'},
+    {type:'button', color:'bg-blue-4', label:'Text'}
+],
+footerControlsBefore:[
+    {type:'button', color:'bg-green-1', label:'Text'},
+    {type:'button', color:'bg-blue-3', label:'Text'},
+],
+footerControlsAfter:[
+    {type:'button', color:'bg-green-1', label:'Text'}
+],
+
+coloring:{
+    headerCapLeft:'bg-blue-1',  
+    headerCapRight:'bg-green-1',  
+    headerBar:'bg-blue-3',  
+    headerTitle:'bg-blue-2',  
+    footerCapLeft:'bg-green-4',  
+    footerCapRight:'bg-green-2',  
+    footerBar:'bg-blue-3',  
+    footerTitle:'bg-green-1',  
+}
+</code></pre>
 
