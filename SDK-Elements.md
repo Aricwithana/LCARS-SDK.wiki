@@ -26,7 +26,7 @@ Generally non-mouse/touch interactive.
 Label and altLabel will be hidden by default on the small, medium and tiny sizing.
 
 `{type:'cap', color:'bg-blue-1', version:'round-right', size:'medium'}`<br>
-`{size:'round | round-right | round-left'}`
+`{version:'round | round-right | round-left'}`
 `{size:'xlarge | large | medium | small | tiny'}`
 
 ### Complex Button
