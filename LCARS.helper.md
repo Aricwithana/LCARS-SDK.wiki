@@ -37,17 +37,19 @@ Note:  Zoom is not cross-browser safe.  While it generally provides a higher vis
 
 //Attach CSS Zoom on Element
 arrive:function(){
-    LCARS.helper.viewportZoom(this.dom, {width:1440, height:1080});
+    var dom = this.dom;
+    LCARS.helper.viewportZoom(dom, {width:1920, height:1192});
     window.addEventListener("resize", function(){
-        LCARS.helper.viewportZoom(this.dom, {width:1440, height:1080}); 
+        LCARS.helper.viewportZoom(dom, {width:1920, height:1192}); 
     });
 }
 
 //Attach Scale on Element
 arrive:function(){
-    LCARS.helper.viewportScale(this.dom, {width:1440, height:1080});
+    var dom = this.dom;
+    LCARS.helper.viewportScale(dom, {width:1920, height:1192});
     window.addEventListener("resize", function(){
-        LCARS.helper.viewportScale(this.dom, {width:1440, height:1080}); 
+        LCARS.helper.viewportScale(dom, {width:1920, height:1192}); 
     });
 }
 
