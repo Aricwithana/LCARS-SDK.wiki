@@ -243,3 +243,36 @@ var exampleUI = {type:'wrapper', id:'wpr_viewport', version:'row', flex:'h'};
 $( document ).ready(function() {
         $('body').append( LCARS.create(exampleUI).dom );
 });
+
+---------------------------------------------------------------------------------------------------------------------------
+LCARS SDK javascript example changes:
+---------------------------------------------------------------------------------------------------------------------------
+v3.11	{type:'wrapper', class:'content', flexC:'v', style:' overflow:auto;'}
+
+v4.0	{type:'wrapper', style:{'overflow':'auto'}, version:'content', flexc:'v'}
+
+
+v3.11	{type:'bar', color:LCARS.colorGen(uiColors), flexC:'h'},
+
+v4.0	{type:'bar', color:LCARS.helper.aRandColor(uiColors), flexc:'h'},
+
+
+v3.11	{type:'elbow', version:'top-left', color:LCARS.colorGen(uiColors), class:'step-two'},
+
+v4.0	{type:'elbow', version:'horizontal', direction:'top-left', color:LCARS.helper.aRandColor(uiColors), class:'step-two'},
+
+
+v3.11	{type:'column', style:'justify-content: flex-end;', flexC:'v', flex:'v', children:[{type:'complexButton', text:'55', template:LCARS.templates.sdk.buttons.complexText.typeG, colors:LCARS.colorGroupGen(uiColors, 3)}]}
+
+v4.0	{type:'column', style:{'justify-content':'flex-end'}, flexc:'v', flex:'v', children:[{type:'complexButton', children:[{type:'cap', version:'round-left'}, {type:'block'}, {type:'text', text:'55'}, {type:'button', version:'round-right'}], colors:LCARS.helper.aRandColorGroup(uiColors, 4)}]}
+
+
+v3.11	{type:'bracket', template:bracket},
+
+v4.0	{type:'defaultBracket', namespace:'sdk', coloring:{
+		elbow:LCARS.helper.aRandColor(uiColors),
+		column1:LCARS.helper.aRandColorGroup(uiColors, 3),				
+		column2:LCARS.helper.aRandColorGroup(uiColors, 3),				
+		column3:LCARS.helper.aRandColorGroup(uiColors, 3),				
+		column4:LCARS.helper.aRandColorGroup(uiColors, 3),
+		animated:'bg-red-1'}},
