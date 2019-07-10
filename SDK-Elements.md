@@ -38,8 +38,6 @@ Mouse/Touch events can be applied to the parent wrapper when passed through its 
 `{type:'complexButton', children:[{...}, {...}, {...}]}`<br>
 `{colors:['array', 'of', 'color', 'strings'}`
 
-### Endcap
-
 ### Elbow
 
 `{type:'elbow', direction:'bottom-left', color:'bg-blue-1', label:'LCARS'}`<br>
@@ -71,6 +69,10 @@ This is to generate non-LCARS based DOM elements, like input fields or non-LCARS
 ### Oval
 
 `{type:'oval', color:'bg-blue-1', size:'small'}`<br>
+
+### SVG
+
+`{type:'svg', xml:'<svg>...</svg>'}`<br>
 
 ### Text
 
